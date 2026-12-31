@@ -1,0 +1,12 @@
+/* Shared student entrance, also visible above the opening briefing. */
+.student-entry-wrap{width:min(1440px,calc(100% - 48px));margin:24px auto 0}
+.student-entry{display:flex;align-items:center;gap:28px;padding:24px;border:1px solid #70f3ee66;border-radius:18px;background:linear-gradient(120deg,#0e2d39f5,#0a1927f5);box-shadow:0 14px 48px #0003;text-align:left;color:#edf8ff}
+.student-qr{display:block;flex:0 0 auto;padding:8px;border-radius:10px;background:white;line-height:0}
+.student-qr img{display:block;width:200px;height:200px;max-width:none;image-rendering:pixelated}
+.student-entry-copy{min-width:0}.student-entry-label{font-size:12px;font-weight:700;letter-spacing:.16em;color:#70f3ee}
+.student-entry h2{font-size:clamp(23px,3vw,32px);line-height:1.3;margin:8px 0 10px}
+.student-entry p{font-size:15px;color:#c1d9e8;line-height:1.7;margin:0 0 14px}
+.student-entry-url{display:inline-block;max-width:100%;font-family:ui-monospace,monospace;font-size:clamp(15px,2.3vw,23px);font-weight:700;color:#ffd078;text-decoration:underline;text-underline-offset:5px;overflow-wrap:anywhere}
+.student-entry a:focus-visible{outline:3px solid #ffd078;outline-offset:5px}
+.boot-copy:has(.student-entry){max-width:none;padding:28px 38px}.boot-copy .student-entry{margin:0 0 22px;background:#081c29eb;padding:18px;gap:24px}.boot-copy .student-qr img{width:180px;height:180px}.boot-copy .student-entry h2{font-size:28px}.boot-copy:has(.student-entry) .boot-orbit{display:none}.boot-copy:has(.student-entry) h1{font-size:clamp(30px,4vw,44px);margin:12px 0}.boot-copy:has(.student-entry) .boot-buttons{margin-top:18px}.boot-copy:has(.student-entry) small{margin-top:16px}
+@media(max-width:600px){.student-entry-wrap{width:calc(100% - 24px);margin-top:12px}.student-entry{flex-direction:column;gap:16px;text-align:center;padding:20px 14px}.student-qr img{width:200px;height:200px}.student-entry h2{font-size:25px}.student-entry p{font-size:14px}.student-entry-url{font-size:18px}.boot-copy:has(.student-entry){padding:18px 16px}.boot-copy .student-entry{padding:16px 10px;gap:14px}.boot-copy .student-qr img{width:180px;height:180px}.boot-copy .student-entry h2{font-size:24px}.boot-copy:has(.student-entry) h1{font-size:30px}}
