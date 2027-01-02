@@ -1,0 +1,13 @@
+[
+  {
+    "text": "不是。它只沿用課本指定的解析度、每筆四週期和每秒三十畫格條件。GPU 分工也不表示 CPU 不必工作，主程式與流程判斷仍需要執行。",
+    "pronounce_text": "不是。它只沿用课本指定的解析度、每笔四周期和每秒三十画格条件。GPU分工也不表示CPU不必工作，主程式与流程判断仍需要执行。",
+    "time_begin": 0.0,
+    "time_end": 11312.607709750568,
+    "text_begin": 0,
+    "text_end": 65,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 62,
+    "is_final_segment": true
+  }
+]

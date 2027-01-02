@@ -1,0 +1,13 @@
+[
+  {
+    "text": "依課本的傳統架構，北橋控制 CPU、記憶體和 AGP 等高速介面；南橋連接鍵盤、滑鼠、硬碟與 USB 等較慢周邊。我們操作的是課本示意。",
+    "pronounce_text": "依课本的传统架构，北桥控制CPU、记忆体和AGP等高速介面;南桥连接键盘、滑鼠、硬碟与USB等较慢周边。我们操作的是课本示意。",
+    "time_begin": 0.0,
+    "time_end": 14319.591836734695,
+    "text_begin": 0,
+    "text_end": 68,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 63,
+    "is_final_segment": true
+  }
+]

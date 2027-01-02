@@ -1,0 +1,13 @@
+[
+  {
+    "text": "可以交換。課本說明各處理器有自己的記憶體、作業系統與程式，並透過鏈結傳送資料；這與各核心直接共用同一個主記憶體的示意不同。",
+    "pronounce_text": "可以交换。课本说明各处理器有自己的记忆体、作业系统与程式，并透过链结传送资料;这与各核心直接共用同一个主记忆体的示意不同。",
+    "time_begin": 0.0,
+    "time_end": 11347.437641723356,
+    "text_begin": 0,
+    "text_end": 61,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 61,
+    "is_final_segment": true
+  }
+]

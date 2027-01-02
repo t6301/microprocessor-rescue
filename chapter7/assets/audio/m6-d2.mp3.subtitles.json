@@ -1,0 +1,13 @@
+[
+  {
+    "text": "計算一顆處理器的核心數時，能不能只算 CPE，把四個 MPE 省略？",
+    "pronounce_text": "计算一颗处理器的核心数时，能不能只算CPE，把四个MPE省略？",
+    "time_begin": 0.0,
+    "time_end": 6842.766439909297,
+    "text_begin": 0,
+    "text_end": 34,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 31,
+    "is_final_segment": true
+  }
+]

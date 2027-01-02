@@ -1,0 +1,13 @@
+[
+  {
+    "text": "大量像素同時做相似運算時，應優先交給 GPU，還是把主程式也一起全部移走？",
+    "pronounce_text": "大量像素同时做相似运算时，应优先交给GPU，还是把主程式也一起全部移走？",
+    "time_begin": 0.0,
+    "time_end": 7620.6349206349205,
+    "text_begin": 0,
+    "text_end": 37,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 36,
+    "is_final_segment": true
+  }
+]

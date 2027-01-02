@@ -100,5 +100,6 @@ $('#startBtn').onclick=()=>start(true);$('#silentBtn').onclick=()=>start(false);
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&current&&!paused)togglePause();});
 $('#zoomGuide').onclick=()=>{if(current&&!paused)togglePause();$('#guideDialog').showModal();};$('#closeGuide').onclick=()=>$('#guideDialog').close();$('#toggleZoom').onclick=()=>$('#guideDialog').classList.toggle('zoomed');
 if(window.CH5_VOICE_PENDING){prefs.voice=false;$('#voiceToggle').checked=false;$('#voiceToggle').disabled=true;$('#startBtn').disabled=true;$('#startBtn').textContent='個人音色準備中';$('#silentBtn').textContent='先看圖與文字，開始任務';$('#voicePendingNote').hidden=false;}
+if(window.CH5_VOICE_PARTIAL){$('#startBtn').textContent='開始任務 · 聆聽老師開場';$('#voicePendingNote').hidden=false;$('#voicePendingNote').textContent='已匯入老師 Lee cc 開場口述；其餘對談目前使用動態文字。';}
 renderProgress();updateStudy(lesson.missions[0]);$('#bootDialog').showModal();
 })();

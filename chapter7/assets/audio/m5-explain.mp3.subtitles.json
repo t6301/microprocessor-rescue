@@ -1,0 +1,24 @@
+[
+  {
+    "text": "應依工作性質分工。請替五張工作卡選擇 CPU、GPU 或感測協同處理器，再啟動一個畫格的處理。",
+    "pronounce_text": "应依工作性质分工。请替五张工作卡选择CPU、GPU或感测协同处理器，再启动一个画格的处理。",
+    "time_begin": 0.0,
+    "time_end": 8224.353741496598,
+    "text_begin": 0,
+    "text_end": 47,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 45,
+    "is_final_segment": true
+  },
+  {
+    "text": "畫面週期數依課本的四千零九十六乘兩千一百六十、每筆四週期、每秒三十畫格範例計算。",
+    "pronounce_text": "画面周期数依课本的四千零九十六乘两千一百六十、每笔四周期、每秒三十画格范例计算。",
+    "time_begin": 8424.353741496598,
+    "time_end": 17426.57596371882,
+    "text_begin": 47,
+    "text_end": 87,
+    "pronounce_text_begin": 45,
+    "pronounce_text_end": 85,
+    "is_final_segment": true
+  }
+]

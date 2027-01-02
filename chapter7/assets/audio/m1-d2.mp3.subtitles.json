@@ -1,0 +1,13 @@
+[
+  {
+    "text": "如果某個工作需要 A 和 B 的結果，我可以把它和 A、B 放在同一個時脈執行嗎？",
+    "pronounce_text": "如果某个工作需要A和B的结果，我可以把它和A、B放在同一个时脉执行吗？",
+    "time_begin": 0.0,
+    "time_end": 6400.0,
+    "text_begin": 0,
+    "text_end": 41,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 35,
+    "is_final_segment": true
+  }
+]

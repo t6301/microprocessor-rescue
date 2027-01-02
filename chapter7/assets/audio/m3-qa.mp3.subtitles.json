@@ -1,0 +1,13 @@
+[
+  {
+    "text": "地位平等不表示資源無限。課本提醒系統匯流排頻寬有限，多個處理器仍會爭用匯流排；本關只操作任務權限與負載，不模擬完整的作業系統。",
+    "pronounce_text": "地位平等不表示资源无限。课本提醒系统汇流排频宽有限，多个处理器仍会争用汇流排;本关只操作任务权限与负载，不模拟完整的作业系统。",
+    "time_begin": 0.0,
+    "time_end": 13019.274376417234,
+    "text_begin": 0,
+    "text_end": 63,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 63,
+    "is_final_segment": true
+  }
+]

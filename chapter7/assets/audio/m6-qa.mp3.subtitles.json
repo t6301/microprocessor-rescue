@@ -1,0 +1,13 @@
+[
+  {
+    "text": "不一樣。核心數描述處理單元的數量；FLOPS 是每秒執行的浮點運算次數。這裡用課本的架構數量做組裝驗收，不能由核心數直接推定真實運算速度。",
+    "pronounce_text": "不一样。核心数描述处理单元的数量;FLOPS是每秒执行的浮点运算次数。这里用课本的架构数量做组装验收，不能由核心数直接推定真实运算速度。",
+    "time_begin": 0.0,
+    "time_end": 12775.464852607709,
+    "text_begin": 0,
+    "text_end": 69,
+    "pronounce_text_begin": 0,
+    "pronounce_text_end": 68,
+    "is_final_segment": true
+  }
+]
