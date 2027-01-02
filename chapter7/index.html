@@ -15,11 +15,11 @@
     <section id="scene" class="scene" aria-label="漫畫情境對談" data-speaker="teacher" data-state="waiting">
       <div class="scene-bar"><div><span id="sceneCode">值班準備</span><span class="live-dot" aria-hidden="true"></span></div><span id="sourceBadge">課本第7章</span></div>
       <div class="comic-grid">
-        <figure class="character teacher-frame"><img id="teacherImage" src="assets/mentor.png" width="768" height="1024" alt="以教師提供照片製作的漫畫老師角色"><figcaption><span>指導老師</span><b>大師</b></figcaption><span class="speaking-mark" aria-hidden="true">⋯</span></figure>
+        <figure class="character teacher-frame"><img id="teacherImage" src="assets/mentor.png" width="768" height="1024" alt="以教師提供照片製作的漫畫老師角色"><figcaption><span>指導老師</span><b>老師</b></figcaption><span class="speaking-mark" aria-hidden="true">⋯</span></figure>
         <div class="incident-board"><span class="board-label">事件記錄</span><h2 id="missionTitle">協作失速事件</h2><p id="sceneDescription">等待接手任務。</p><div id="sceneVisual" class="scene-visual" aria-label="情境狀態示意"></div><span id="stepLabel" class="step-label">先觀察，再判斷。</span></div>
         <figure class="character learner-frame"><img src="assets/learner.png" width="768" height="1024" alt="漫畫角色：實習工程師小岑"><figcaption><span>實習工程師</span><b>小岑</b></figcaption><span class="speaking-mark" aria-hidden="true">⋯</span></figure>
       </div>
-      <div class="dialogue-box"><div class="speaker-meta"><b id="speakerName">指導老師 · 大師</b><span id="voiceState">按開始接收任務</span></div><p id="dialogueText" aria-label="逐幕對談文字"></p><div class="line-track"><i id="lineProgress"></i></div><div id="readingStatus" class="reading-status" role="status"></div></div>
+      <div class="dialogue-box"><div class="speaker-meta"><b id="speakerName">指導老師</b><span id="voiceState">按開始接收任務</span></div><p id="dialogueText" aria-label="逐幕對談文字"></p><div class="line-track"><i id="lineProgress"></i></div><div id="readingStatus" class="reading-status" role="status"></div></div>
       <div id="waitPanel" class="wait-panel" hidden><b id="countdownNumber">3</b><div><strong id="waitTitle">先想一想。</strong><span>倒數結束才會出現選項。</span></div></div>
       <div id="answerOptions" class="answer-options" hidden inert></div>
       <div id="predictionFeedback" class="prediction-feedback" role="status" hidden></div>
@@ -30,7 +30,7 @@
     <details class="scope-note"><summary>課本依據與模擬範圍</summary><p>概念與用語依使用者提供《微處理機》第7章，頁177–196。每關標示對應頁碼。指令傳送、匯流排授權與負載條件為教學模型；七項運算的三時脈排程、畫格計算與 SW26010 數量依課本範例。南北橋與超級電腦均標示為課本案例；不將歷年排名、範例時脈或架構說成所有現代硬體的現況。</p><p>老師角色由使用者提供照片製成漫畫形象，實習工程師為虛構角色。配音為合成華語音色。網站不使用相機或麥克風，紀錄只存於這台裝置的瀏覽器。</p></details>
     <footer><span>µLAB / 第7章 多核心微處理機</span><a href="https://t6301.github.io/microprocessor-rescue/">第6章：系統救援任務 ↗</a></footer>
   </main>
-  <dialog id="bootDialog" class="boot-dialog" aria-labelledby="bootHeading"><div class="boot-art"><img src="assets/mentor.png" alt="老師漫畫角色"><span>指導老師 · 大師</span></div><div class="boot-text"><p class="overline">新的班次，新的疑問。</p><h2 id="bootHeading">多核心行動組<br><em>現在，接手現場。</em></h2><p>先聽老師與小岑對談，想清楚，再動手。<br>七個現場，不只選答案，還要讓配置通過驗收。</p><div class="boot-actions"><button id="startBtn" class="primary">開始任務 · 啟用口述</button><button id="silentBtn">靜音開始</button></div><small>角色依照片製作｜雙角色合成華語配音｜課本第7章</small></div></dialog>
+  <dialog id="bootDialog" class="boot-dialog" aria-labelledby="bootHeading"><div class="boot-art"><img src="assets/mentor.png" alt="老師漫畫角色"><span>指導老師</span></div><div class="boot-text"><p class="overline">新的班次，新的疑問。</p><h2 id="bootHeading">多核心行動組<br><em>現在，接手現場。</em></h2><p>先聽老師與小岑對談，想清楚，再動手。<br>七個現場，不只選答案，還要讓配置通過驗收。</p><div class="boot-actions"><button id="startBtn" class="primary">開始任務 · 啟用口述</button><button id="silentBtn">靜音開始</button></div><small>角色依照片製作｜雙角色合成華語配音｜課本第7章</small></div></dialog>
   <dialog id="recordsDialog" class="records-dialog" aria-labelledby="recordsTitle"><div class="records-head"><h2 id="recordsTitle">本機交班紀錄</h2><button id="closeRecords" aria-label="關閉交班紀錄">✕</button></div><p>資料只保存在目前瀏覽器。完成後下載，依老師指定的方式繳交。</p><div id="recordsList"></div><div class="record-actions"><button id="downloadRecords" class="primary">下載 JSON 紀錄</button><button id="newShift">開新班次</button></div></dialog>
   <audio id="narration" preload="metadata"></audio>
   <script src="lesson-data.js"></script><script src="audio-data.js"></script><script src="engine.js"></script><script src="games.js"></script><script src="app.js"></script>

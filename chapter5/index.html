@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#142334">
-  <meta name="description" content="依微處理機第5章製作的中斷互動教學。真人感漫畫對談、逐幕配音、延遲選答與十一項操作任務。">
+  <meta name="description" content="依微處理機第5章製作的中斷互動教學。真人感漫畫對談、逐幕文字、延遲選答與十一項操作任務。">
   <title>中斷救援隊｜第5章互動任務</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -15,11 +15,11 @@
     <section id="scene" class="scene" aria-label="漫畫情境對談" data-speaker="teacher" data-state="waiting">
       <div class="scene-bar"><div><span id="sceneCode">值班準備</span><span class="live-dot" aria-hidden="true"></span></div><span id="sourceBadge">課本第5章</span></div>
       <div class="comic-grid">
-        <figure class="character teacher-frame"><img id="teacherImage" src="assets/mentor.png" width="768" height="1024" alt="以教師提供照片製作的漫畫老師角色"><figcaption><span>指導老師</span><b>大師</b></figcaption><span class="speaking-mark" aria-hidden="true">⋯</span></figure>
+        <figure class="character teacher-frame"><img id="teacherImage" src="assets/mentor.png" width="768" height="1024" alt="以教師提供照片製作的漫畫老師角色"><figcaption><span>指導老師</span><b>老師</b></figcaption><span class="speaking-mark" aria-hidden="true">⋯</span></figure>
         <div class="incident-board"><span class="board-label">事件記錄</span><h2 id="missionTitle">協作失速事件</h2><p id="sceneDescription">等待接手任務。</p><div id="sceneVisual" class="scene-visual" aria-label="情境狀態示意"></div><span id="stepLabel" class="step-label">先觀察，再判斷。</span></div>
         <figure class="character learner-frame"><img src="assets/learner.png" width="768" height="1024" alt="漫畫角色：實習工程師小岑"><figcaption><span>實習工程師</span><b>小岑</b></figcaption><span class="speaking-mark" aria-hidden="true">⋯</span></figure>
       </div>
-      <div class="dialogue-box"><div class="speaker-meta"><b id="speakerName">指導老師 · 大師</b><span id="voiceState">按開始接收任務</span></div><p id="dialogueText" aria-label="逐幕對談文字"></p><div class="line-track"><i id="lineProgress"></i></div><div id="readingStatus" class="reading-status" role="status"></div></div>
+      <div class="dialogue-box"><div class="speaker-meta"><b id="speakerName">指導老師</b><span id="voiceState">按開始接收任務</span></div><p id="dialogueText" aria-label="逐幕對談文字"></p><div class="line-track"><i id="lineProgress"></i></div><div id="readingStatus" class="reading-status" role="status"></div></div>
       <div id="waitPanel" class="wait-panel" hidden><b id="countdownNumber">3</b><div><strong id="waitTitle">先想一想。</strong><span>倒數結束才會出現選項。</span></div></div>
       <div id="answerOptions" class="answer-options" hidden inert></div>
       <div id="predictionFeedback" class="prediction-feedback" role="status" hidden></div>
@@ -27,11 +27,11 @@
     </section>
     <section id="workbench" class="workbench" hidden inert aria-label="學生操作區"><div class="workbench-heading"><div><span class="overline">輪到你接手</span><h2 id="workTitle"></h2><p id="workGoal"></p></div><button id="askBtn" class="ask-button">我有疑問，問老師 ↗</button></div><div id="helpPanel" class="help-panel" hidden><b id="helpQuestion"></b><p id="helpAnswer"></p><button id="closeHelp">關閉解答</button></div><details id="studyGuide" class="study-guide" open><summary>看圖解說｜不懂可以隨時回來看</summary><div class="study-layout"><figure><img id="guideImage" alt="本關圖解"><figcaption id="guideCaption"></figcaption><button id="zoomGuide">放大圖解 ↗</button></figure><div><span id="guidePage" class="overline"></span><h3>先看懂這三件事</h3><ol id="guidePoints"></ol><p class="guide-hint">先跟著圖上的箭頭看一次，再操作下方控制。按錯時會提供對應提示，不會直接扣除作答機會。</p></div></div></details><div id="gameArea"></div><div id="workStatus" class="work-status" role="status">觀察目前配置，試著動手調整。</div></section>
     <section id="completion" class="completion" hidden><span class="overline">任務驗收通過</span><h2>中斷服務恢復正常。</h2><p id="completionDetail"></p><button id="nextMission" class="primary">接手下一項任務 →</button></section>
-    <details class="scope-note"><summary>課本依據、易混淆觀念與模擬範圍</summary><p>依使用者提供《微處理機》第5章p.125–144。5-1選三個觀念、5-2選三個、5-3選兩個、5-4選三個，共11關。「易混淆」為教學設計判斷，並非宣稱已測量這個班級的學習錯誤。</p><p>每關附原創重繪圖、頁碼與白話說明；按「放大圖解」可查看細節。暫存器初值、資料筆數與請求情境為遊戲設定。優先順序以本章圖示接線及指定固定模式為範圍，不將IRQ數字、中斷向量編號與晶片接腳編號混為通用排序。</p><p>圖5-10及p.130的中斷認可線為INTA，本介面沿用圖示名稱；p.138本文的INTR＝0標示不據以更改認可線名稱。PIC ISR是服務暫存器，與中斷服務程式ISR不同。本關不模擬完整8259初始化、巢狀服務或電氣時序。</p><p>配音指定使用教師的ElevenLabs音色；未連線時以文字模式操作，不以其他音色替代。網站紀錄只存目前瀏覽器。</p></details>
+    <details class="scope-note"><summary>課本依據、易混淆觀念與模擬範圍</summary><p>依使用者提供《微處理機》第5章p.125–144。5-1選三個觀念、5-2選三個、5-3選兩個、5-4選三個，共11關。「易混淆」為教學設計判斷，並非宣稱已測量這個班級的學習錯誤。</p><p>每關附原創重繪圖、頁碼與白話說明；按「放大圖解」可查看細節。暫存器初值、資料筆數與請求情境為遊戲設定。優先順序以本章圖示接線及指定固定模式為範圍，不將IRQ數字、中斷向量編號與晶片接腳編號混為通用排序。</p><p>圖5-10及p.130的中斷認可線為INTA，本介面沿用圖示名稱；p.138本文的INTR＝0標示不據以更改認可線名稱。PIC ISR是服務暫存器，與中斷服務程式ISR不同。本關不模擬完整8259初始化、巢狀服務或電氣時序。</p><p>配音指定使用教師的ElevenLabs音色；開場稱呼已改成「老師」，修訂配音匯入前使用動態文字操作。網站紀錄只存目前瀏覽器。</p></details>
     <footer><span>µLAB / 第5章 中斷</span><a href="https://t6301.github.io/microprocessor-rescue/">第6章：系統救援任務 ↗</a></footer>
   </main>
-  <dialog id="bootDialog" class="boot-dialog" aria-labelledby="bootHeading"><div class="boot-art"><img src="assets/mentor.png" alt="老師漫畫角色"><span>指導老師 · 大師</span></div><div class="boot-text"><p class="overline">新的班次，新的疑問。</p><h2 id="bootHeading">中斷救援隊<br><em>現在，接手現場。</em></h2><p>先看圖解，再跟著老師與小岑釐清疑問。<br>十一個現場，不只選答案，還要讓配置通過驗收。</p><div class="boot-actions"><button id="startBtn" class="primary">開始任務 · 啟用口述</button><button id="silentBtn">靜音開始</button></div><p id="voicePendingNote" class="voice-pending" hidden>目前開放圖解與動態文字版；教師個人音色尚未完成匯入。</p><small>角色依照片製作｜個人音色待匯入｜課本第5章</small></div></dialog>
+  <dialog id="bootDialog" class="boot-dialog" aria-labelledby="bootHeading"><div class="boot-art"><img src="assets/mentor.png" alt="老師漫畫角色"><span>指導老師</span></div><div class="boot-text"><p class="overline">新的班次，新的疑問。</p><h2 id="bootHeading">中斷救援隊<br><em>現在，接手現場。</em></h2><p>先看圖解，再跟著老師與小岑釐清疑問。<br>十一個現場，不只選答案，還要讓配置通過驗收。</p><div class="boot-actions"><button id="startBtn" class="primary">開始任務 · 啟用口述</button><button id="silentBtn">靜音開始</button></div><p id="voicePendingNote" class="voice-pending" hidden>目前開放圖解與動態文字版；教師個人音色尚未完成匯入。</p><small>角色依照片製作｜個人音色待匯入｜課本第5章</small></div></dialog>
   <dialog id="recordsDialog" class="records-dialog" aria-labelledby="recordsTitle"><div class="records-head"><h2 id="recordsTitle">本機交班紀錄</h2><button id="closeRecords" aria-label="關閉交班紀錄">✕</button></div><p>資料只保存在目前瀏覽器。完成後下載，依老師指定的方式繳交。</p><div id="recordsList"></div><div class="record-actions"><button id="downloadRecords" class="primary">下載 JSON 紀錄</button><button id="newShift">開新班次</button></div></dialog>
   <dialog id="guideDialog" aria-label="放大課本式圖解"><div class="records-head"><b>圖解細看</b><div><button id="toggleZoom">原尺寸／適合畫面</button><button id="closeGuide">關閉圖解</button></div></div><div class="guide-scroll"><img id="guideZoomImg" alt="放大圖解"></div></dialog><audio id="narration" preload="metadata"></audio>
-  <script src="lesson-data.js"></script><script src="audio-data.js"></script><script src="engine.js"></script><script src="games.js"></script><script src="app.js"></script>
+  <script src="lesson-data.js?v=teacher2"></script><script src="audio-data.js?v=teacher2"></script><script src="engine.js"></script><script src="games.js"></script><script src="app.js?v=teacher2"></script>
 </body></html>

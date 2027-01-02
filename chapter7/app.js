@@ -15,7 +15,7 @@ function setMode(next){mode=next;$('#scene').dataset.state=next;syncControls();}
 function syncControls(){const active=!!current;$('#pauseBtn').disabled=!active;$('#pauseBtn').textContent=paused?'繼續播放':'暫停';$('#skipBtn').disabled=!active||current.kind==='gate';$('#replayBtn').disabled=mode==='waiting'||current?.kind==='gate';}
 function stopSegment(){cancelAnimationFrame(raf);audio.pause();if(current){const old=current;current=null;old.resolve(false);}paused=false;syncControls();}
 function conceal(){for(const s of ['#workbench','#answerOptions']){$(s).hidden=true;$(s).inert=true;}$('#completion').hidden=true;$('#helpPanel').hidden=true;$('#waitPanel').hidden=true;$('#predictionFeedback').hidden=true;}
-function setSpeaker(who){$('#scene').dataset.speaker=who;$('#speakerName').textContent=who==='teacher'?'指導老師 · 大師':'實習工程師 · 小岑';}
+function setSpeaker(who){$('#scene').dataset.speaker=who;$('#speakerName').textContent=who==='teacher'?'指導老師':'實習工程師 · 小岑';}
 function updateProgress(value){$('#lineProgress').style.width=Math.min(100,value*100)+'%';}
 function finishSegment(ok=true){if(!current)return;const old=current;current=null;cancelAnimationFrame(raf);audio.pause();if(old.kind==='line'){const node=$('#dialogueText');node.textContent=old.text;node.scrollTop=node.scrollHeight;updateProgress(1);$('#voiceState').textContent='本幕結束';}else{$('#waitPanel').hidden=true;}syncControls();old.resolve(ok);}
 function frame(now){
